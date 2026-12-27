@@ -11,6 +11,8 @@ ul {
 li {
     font-size: 20px;
     margin: 15px;
+    color: black;
+    transition: color 0.3s ease;
 }
 
 li::before {
@@ -19,6 +21,6 @@ li::before {
 }
 
 li:hover {
-    color: blue;
+    color: red;
     cursor: pointer;
 }

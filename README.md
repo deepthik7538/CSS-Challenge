@@ -34,7 +34,7 @@ Create a simple webpage with a heading, a paragraph, and a link. Style them usin
 
 🌐 Live Demo
 
-"Click here to view Day 1" (YOUR_DAY_1_HOSTED_LINK)
+"Click here to view Day 1" (https://deepthik7538.github.io/CSS-Challenge/)
 
 📚 What I Learned
 

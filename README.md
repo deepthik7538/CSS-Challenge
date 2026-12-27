@@ -10,14 +10,23 @@ The main goal of this challenge was to improve my frontend development skills th
 
 Day| Task| Hosted Link
 Day 1| Basic HTML and CSS Styling| "View Day 1" (https://deepthik7538.github.io/CSS-Challenge/Day%201/index.html)
+
 Day 2| CSS Box Model| "View Day 2" (https://deepthik7538.github.io/CSS-Challenge/Day%202/index.html)
+
 Day 3| Flexbox Layout| "View Day 3" (https://deepthik7538.github.io/CSS-Challenge/Day%203/index.html)
+
 Day 4| CSS Grid Layout| "View Day 4" (https://deepthik7538.github.io/CSS-Challenge/Day%204/index.html)
+
 Day 5| Hover & Transition Effects| "View Day 5" (https://deepthik7538.github.io/CSS-Challenge/Day%205/index.html)
+
 Day 6| CSS Positioning| "View Day 6" (https://deepthik7538.github.io/CSS-Challenge/Day%206/index.html)
+
 Day 7| Pseudo-classes & Pseudo-elements| "View Day 7" (https://deepthik7538.github.io/CSS-Challenge/Day%207/index.html)
+
 Day 8| Responsive Design| "View Day 8" (https://deepthik7538.github.io/CSS-Challenge/Day%208/index.html)
+
 Day 9| CSS Animations| "View Day 9" (https://deepthik7538.github.io/CSS-Challenge/Day%208/index.html)
+
 Day 10| Mini Project – Personal Portfolio| "View Day 10" (https://deepthik7538.github.io/CSS-Challenge/Day%2010/index.html)
 
 🛠️ Technologies Used

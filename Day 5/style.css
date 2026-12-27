@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+    padding: 50px;
+}
+
+h1 {
+    color: #333;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.color {
+    background-color: blue;
+    color: white;
+}
+
+.color:hover {
+    background-color: green;
+}
+
+.cart {
+    background-color: orange;
+    color: white;
+}
+
+.cart:hover {
+    transform: cart(1.2);
+}
+
+.zoom {
+    background-color: purple;
+    color: white;
+}
+
+.zoom:hover {
+    transform: zoom(10deg);
+}

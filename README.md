@@ -25,7 +25,7 @@ Day 7| Pseudo-classes & Pseudo-elements| "View Day 7" (https://deepthik7538.gith
 
 Day 8| Responsive Design| "View Day 8" (https://deepthik7538.github.io/CSS-Challenge/Day%208/index.html)
 
-Day 9| CSS Animations| "View Day 9" (https://deepthik7538.github.io/CSS-Challenge/Day%208/index.html)
+Day 9| CSS Animations| "View Day 9" (https://deepthik7538.github.io/CSS-Challenge/Day%209/index.html)
 
 Day 10| Mini Project – Personal Portfolio| "View Day 10" (https://deepthik7538.github.io/CSS-Challenge/Day%2010/index.html)
 

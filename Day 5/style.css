@@ -40,6 +40,7 @@ button {
 }
 
 .cart:hover {
+    background-color: red;
     transform: scale(1.2);
 }
 
@@ -49,5 +50,6 @@ button {
 }
 
 .zoom:hover {
+    background-color: pink;
     transform: rotate(10deg);
 }

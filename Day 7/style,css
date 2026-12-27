@@ -1,0 +1,24 @@
+body {
+    font-family: Arial;
+    background-color: lightyellow;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    font-size: 20px;
+    margin: 15px;
+}
+
+li::before {
+    content: "★ ";
+    color: orange;
+}
+
+li:hover {
+    color: blue;
+    cursor: pointer;
+}
